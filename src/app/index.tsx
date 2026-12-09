@@ -1,4 +1,11 @@
-import { Text, View, StyleSheet } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
+
+import { LinearGradient } from 'expo-linear-gradient';
+
+<LinearGradient 
+ colors={['#00457d', '#05051f']} 
+ style={{ flex: 1 }} 
+/>
 
 export default function Index() {
   return (
