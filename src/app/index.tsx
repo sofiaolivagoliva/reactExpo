@@ -48,3 +48,9 @@ const styles = StyleSheet.create({
     fontWeight: "600",
   },
 });
+
+import {tipo de pacote, é para gradient} from "nome da biblioteca";
+
+// primeiro   nos trasemos a pagina inicial
+export default function index() {
+  return (
